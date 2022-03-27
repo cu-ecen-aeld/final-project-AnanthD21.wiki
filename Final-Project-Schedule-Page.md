@@ -18,5 +18,5 @@ Please use these status icons for the status column:
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     | :x:  | Ananth              | [Raspberry Pi board bring up using buildroot](https://github.com/cu-ecen-aeld/final-project-AnanthD21/issues/1) |
-| Sprint 1     | :x:       | Abhishek              | [Raspberry Pi board bring up using Yocto](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
+| Sprint 1     | :x:       | Abhishek              | [Raspberry Pi board bring up using Yocto](https://github.com/cu-ecen-aeld/final-project-SuryawanshiAbhishek/issues/1) |
 | Sprint 1     | :x:                | Karthik              | [interfacing of temperature sensor using I2C](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/3) |
