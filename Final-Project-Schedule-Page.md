@@ -17,6 +17,6 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :X:  | Ananth              | [board bring up using buildroot](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1) |
-| Sprint 1     | :X:       | Abhishek              | [board bring up using Yocto](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
+| Sprint 1     | :x:  | Ananth              | [board bring up using buildroot](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1) |
+| Sprint 1     | :x:       | Abhishek              | [board bring up using Yocto](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
 | Sprint 1     | :x:                | Karthik              | [interfacing of temperature sensor using I2C](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/3) |
