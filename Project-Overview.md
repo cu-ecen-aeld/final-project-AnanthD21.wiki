@@ -22,6 +22,9 @@ Both server and client shall run on Raspberry Pi hardware.
 * To configure I2C driver in Yocto build system.
 * To configure GPIO driver in buildroot system.
 
+# Block Diagram
+![image](https://user-images.githubusercontent.com/89766346/160294330-85b4b64d-1ffb-4fce-b0dd-9afe3f9fea7a.png)
+
 # Target Build System
 * Buildroot shall be utilised on client side.
 * Yocto shall be utilised on server side.
