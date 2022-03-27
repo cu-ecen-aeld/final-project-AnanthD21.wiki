@@ -59,13 +59,28 @@ TBD: Modify the content below:
 * Application code will be hosted at [shared link](https://github.com/cu-ecen-aeld/final-project-karthik-b-r)
 
 # Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
+Ananth Deshpande:
+* board bring up using buildroot.
+* GPIO configuration for LCD in buildroot.
+* Client code development.
+* 16x2 LCD interfacing.
+
+Abhishek Suryawanshi:
+* board bring up using yocto.
+* I2C configuration for sensors in yocto.
+* I2C interfacing of HTU21D humidity sensor.
+* Wifi configuration.
+
+Karthik Baggaon Rajendra:
+* I2C interfacing of temperature sensor MLX90614.
+* Server code development.
+* Server-client code integration and testing.
 
 ## Team project members:
 
 * Ananth Deshpande (Embedded Software Developer)
 * Abhishek Suryawanshi (Embedded Software Developer)
-* Karthik b r (Embedded Software Developer)
+* Karthik baggaon rajendra (Embedded Software Developer)
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
