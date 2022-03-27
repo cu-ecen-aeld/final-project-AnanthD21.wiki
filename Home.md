@@ -1,7 +1,12 @@
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
-
+This project aims to obtain indoor ambience parameters utilizing temperature and humidity sensors.
+The application of this project would be to obtain current temperature and humidity levels which can
+be used in food storage units, homes, laboratories etc.
+We shall employ server-client communication as fundamental means of data transfer. In order to display
+temperature and humidity levels a 16x2 LCD shall be utilized on server side and the build system shall
+be buildroot on server.
+On the other hand, the sensors shall be interfaced on client side and the build system shall be yocto.
+Both server and client shall run on Rasberry Pi hardware.
 
 # Target Build System
 TBD: Mention whether you plan to use buildroot or Yocto.
