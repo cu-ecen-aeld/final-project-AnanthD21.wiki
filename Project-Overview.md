@@ -86,4 +86,4 @@ Karthik Baggaon Rajendra:
 * Karthik baggaon rajendra (Embedded Software Developer)
 
 # Schedule Page
-https://github.com/cu-ecen-aeld/final-project-AnanthD21/wiki/Final-Project-Schedule-Page
+[Schedule page link](https://github.com/cu-ecen-aeld/final-project-AnanthD21/wiki/Final-Project-Schedule-Page)
