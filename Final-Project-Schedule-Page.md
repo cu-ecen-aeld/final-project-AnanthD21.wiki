@@ -17,6 +17,6 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :x:  | Ananth              | [Raspberry Pi board bring up using buildroot](https://github.com/cu-ecen-aeld/final-project-AnanthD21/issues/1) |
-| Sprint 1     | :x:       | Abhishek              | [Raspberry Pi board bring up using Yocto](https://github.com/cu-ecen-aeld/final-project-SuryawanshiAbhishek/issues/1) |
-| Sprint 1     | :x:                | Karthik              | [interfacing of temperature sensor using I2C](https://github.com/cu-ecen-aeld/final-project-karthik-b-r/issues/1) |
+| Sprint 1     | :heavy_plus_sign:  | Ananth              | [Raspberry Pi board bring up using buildroot](https://github.com/cu-ecen-aeld/final-project-AnanthD21/issues/1) |
+| Sprint 1     | :heavy_plus_sign:       | Abhishek              | [Raspberry Pi board bring up using Yocto](https://github.com/cu-ecen-aeld/final-project-SuryawanshiAbhishek/issues/1) |
+| Sprint 1     | :heavy_plus_sign:                | Karthik              | [interfacing of temperature sensor using I2C](https://github.com/cu-ecen-aeld/final-project-karthik-b-r/issues/1) |
