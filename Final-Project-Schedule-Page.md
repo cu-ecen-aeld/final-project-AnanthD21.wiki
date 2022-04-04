@@ -20,3 +20,6 @@ Please use these status icons for the status column:
 | Sprint 1     | :heavy_check_mark:  | Ananth              | [Raspberry Pi board bring up using buildroot](https://github.com/cu-ecen-aeld/final-project-AnanthD21/issues/1) |
 | Sprint 1     | :heavy_check_mark:       | Abhishek              | [Raspberry Pi board bring up using Yocto](https://github.com/cu-ecen-aeld/final-project-SuryawanshiAbhishek/issues/1) |
 | Sprint 1     | :heavy_check_mark:                | Karthik              | [interfacing of temperature sensor using I2C](https://github.com/cu-ecen-aeld/final-project-karthik-b-r/issues/1) |
+| Sprint 2     | :x:  | Ananth              | [client implementation to obtain temp and humidity sensor values]() |
+| Sprint 2     | :x:  | Abhishek              | [server implementation to provide temp value to client]() |
+| Sprint 2     | :x:  | Karthik              | [16x2 LCD integration on the client side]() |
