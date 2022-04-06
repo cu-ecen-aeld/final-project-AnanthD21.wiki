@@ -20,6 +20,6 @@ Please use these status icons for the status column:
 | Sprint 1     | :heavy_check_mark:  | Ananth              | [Raspberry Pi board bring up using buildroot](https://github.com/cu-ecen-aeld/final-project-AnanthD21/issues/1) |
 | Sprint 1     | :heavy_check_mark:       | Abhishek              | [Raspberry Pi board bring up using Yocto](https://github.com/cu-ecen-aeld/final-project-SuryawanshiAbhishek/issues/1) |
 | Sprint 1     | :heavy_check_mark:                | Karthik              | [interfacing of temperature sensor using I2C](https://github.com/cu-ecen-aeld/final-project-karthik-b-r/issues/1) |
-| Sprint 2     | :x:  | Ananth              | [client implementation to obtain humidity sensor values](https://github.com/cu-ecen-aeld/final-project-AnanthD21/issues/2) |
-| Sprint 2     | :x:  | Abhishek              | [server implementation to provide humidity value to client](https://github.com/cu-ecen-aeld/final-project-SuryawanshiAbhishek/issues/2) |
-| Sprint 2     | :x:  | Karthik              | [16x2 LCD integration on the client side](https://github.com/cu-ecen-aeld/final-project-karthik-b-r/issues/2) |
+| Sprint 2     | :heavy_plus_sign:  | Ananth              | [client implementation to obtain humidity sensor values](https://github.com/cu-ecen-aeld/final-project-AnanthD21/issues/2) |
+| Sprint 2     | :heavy_plus_sign:  | Abhishek              | [server implementation to provide humidity value to client](https://github.com/cu-ecen-aeld/final-project-SuryawanshiAbhishek/issues/2) |
+| Sprint 2     | :heavy_plus_sign:  | Karthik              | [16x2 LCD integration on the client side](https://github.com/cu-ecen-aeld/final-project-karthik-b-r/issues/2) |
