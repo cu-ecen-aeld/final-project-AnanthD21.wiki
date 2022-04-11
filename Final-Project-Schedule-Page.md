@@ -24,5 +24,5 @@ Please use these status icons for the status column:
 | Sprint 2     | :heavy_check_mark:  | Abhishek              | [server implementation to provide humidity value to client](https://github.com/cu-ecen-aeld/final-project-SuryawanshiAbhishek/issues/2) |
 | Sprint 2     | :heavy_check_mark:  | Karthik              | [16x2 LCD integration on the client side](https://github.com/cu-ecen-aeld/final-project-karthik-b-r/issues/2) |
 | Sprint 3     | :heavy_plus_sign:  | Ananth              | [complete integration of code, end to end implementation and testing](https://github.com/cu-ecen-aeld/final-project-AnanthD21/issues/3) |
-| Sprint 3     | :heavy_plus_sign:  | Abhishek              | [enable real time clock on server side for timestamping sensor values]() |
+| Sprint 3     | :heavy_plus_sign:  | Abhishek              | [enable real time clock on server side for timestamping sensor values](https://github.com/cu-ecen-aeld/final-project-SuryawanshiAbhishek/issues/3) |
 | Sprint 3     | :heavy_plus_sign:  | Karthik              | [LCD and client code integration and testing]() |
