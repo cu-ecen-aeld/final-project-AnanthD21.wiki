@@ -64,20 +64,24 @@ TBD: Modify the content below:
 # Group Overview
 Ananth Deshpande:
 * board bring up using buildroot.
-* GPIO configuration for LCD in buildroot.
-* Client code development.
-* 16x2 LCD interfacing.
+* Wifi configuration on buildroot.
+* I2C configuration for sensors in buildroot.
+* Server code development.
+* Server-client code integration and testing.
 
 Abhishek Suryawanshi:
 * board bring up using yocto.
+* Wifi configuration on yocto.
 * I2C configuration for sensors in yocto.
 * I2C interfacing of HTU21D humidity sensor.
-* Wifi configuration.
+* NTP configuration and implementation.
+* Wifi and NTP init scripts.
 
 Karthik Baggaon Rajendra:
 * I2C interfacing of temperature sensor MLX90614.
-* Server code development.
-* Server-client code integration and testing.
+* 16x2 LCD interfacing.
+* GPIO configuration for LCD in buildroot.
+* Client code development.
 
 ## Team project members:
 
