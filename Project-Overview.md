@@ -3,14 +3,14 @@ This project aims to obtain indoor ambience parameters utilizing temperature and
 The application of this project would be to obtain current temperature and humidity levels which can
 be used in food storage units, homes, laboratories etc.
 We shall employ server-client communication as fundamental means of data transfer. In order to display
-temperature and humidity levels a 16x2 LCD shall be utilized on client side and the build system shall
-be buildroot on client.
-On the other hand, the sensors shall be interfaced on server side and the build system shall be yocto.
+temperature and humidity levels a 16x2 LCD shall be utilized on the server-side and the build system shall
+be buildroot on server.
+On the other hand, the sensors shall be interfaced on the client-side and the build system shall be yocto.
 Both server and client shall run on Raspberry Pi hardware.
 
 # Goals
-* Build a custom linux image using build root for client.
-* Build a custom linux image using yocto for server.
+* Build a custom linux image using build root for server.
+* Build a custom linux image using yocto for client.
 * Interface MLX90614 temperature sensor with Raspberry Pi using I2C.
 * Interface HTU21D humidity sensor with Raspberry Pi using I2C.
 * Interface 16x2 LCD to display sensor values.
@@ -27,8 +27,8 @@ Both server and client shall run on Raspberry Pi hardware.
 
 
 # Target Build System
-* Buildroot shall be utilised on client side.
-* Yocto shall be utilised on server side.
+* Buildroot shall be utilised on server side.
+* Yocto shall be utilised on client side.
 
 
 # Hardware Platform
@@ -41,15 +41,16 @@ Both server and client shall run on Raspberry Pi hardware.
 
 
 # Previously Discussed Content
-* yocto implementation from assignment 6 shall be referenced for server.
-* buildroot implementation from assignment 4 shall be referenced for client.
-* aesd socket code shall be refenced during server-client code development.
+* yocto implementation from assignment 6 shall be referenced for client.
+* buildroot implementation from assignment 4 shall be referenced for server.
+
 
 # New Content
 * buildroot build system for Raspberry Pi.
 * yocto build system for Raspberry Pi.
 * I2C configuration in yocto.
 * GPIO configuration in buildroot.
+* Network Time Protocol configuration for real-time clock. 
 * socket communication between Raspberry Pi boards.
 
 # Shared Material
@@ -67,7 +68,7 @@ Ananth Deshpande:
 * board bring up using buildroot.
 * Wifi configuration on buildroot.
 * I2C configuration for sensors in buildroot.
-* Server code development.
+* client code development.
 * Server-client code integration and testing.
 
 Abhishek Suryawanshi:
@@ -82,7 +83,7 @@ Karthik Baggaon Rajendra:
 * I2C interfacing of temperature sensor MLX90614.
 * 16x2 LCD interfacing.
 * GPIO configuration for LCD in buildroot.
-* Client code development.
+* Server code development.
 
 ## Team project members:
 
