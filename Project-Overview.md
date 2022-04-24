@@ -23,7 +23,8 @@ Both server and client shall run on Raspberry Pi hardware.
 * To configure GPIO driver in buildroot system.
 
 # Block Diagram
-![image](https://user-images.githubusercontent.com/89766346/160294330-85b4b64d-1ffb-4fce-b0dd-9afe3f9fea7a.png)
+<img width="568" alt="Block_Diagram_updated" src="https://user-images.githubusercontent.com/89742057/164958038-9d7ceb91-0e03-4337-a6bd-7b4b0a69ecb9.PNG">
+
 
 # Target Build System
 * Buildroot shall be utilised on client side.
