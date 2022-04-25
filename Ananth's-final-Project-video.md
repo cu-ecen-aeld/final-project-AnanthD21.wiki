@@ -9,6 +9,7 @@
 * Raspberry Pi board boot-up via image generated using buildroot.
 * I2C driver capability on buildroot developed as a fallback in case of yocto image failure.
 * SSH capability on raspberry pi achieved via Buildroot.
+* Development of server code.
 * Server-Client communication between two raspberry pi's.
 * Client code capability to read both sensor's data and transfer the same over socket to server.
 
