@@ -43,8 +43,8 @@ Both server and client shall run on Raspberry Pi hardware.
 
 
 # Previously Discussed Content
-* yocto implementation from assignment 6 shall be referenced for client.
-* buildroot implementation from assignment 4 shall be referenced for server.
+* yocto implementation from assignment 6 shall be referenced for client board bring up.
+* buildroot implementation from assignment 4 shall be referenced for server board bring up.
 
 
 # New Content
