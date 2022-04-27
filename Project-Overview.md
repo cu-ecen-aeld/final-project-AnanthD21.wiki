@@ -22,6 +22,7 @@ Both server and client shall run on Raspberry Pi hardware.
 * To implement Yocto concepts learnt in AESD class on Raspberry Pi.
 * To configure I2C driver in Yocto build system.
 * To configure GPIO driver in buildroot system.
+* To configure NTP in Yocto build system.
 
 # Block Diagram
 <img width="568" alt="Block_Diagram_updated" src="https://user-images.githubusercontent.com/89742057/164958038-9d7ceb91-0e03-4337-a6bd-7b4b0a69ecb9.PNG">
