@@ -4,6 +4,8 @@
 
 # Video Link:
 
+* [project demo video link](https://drive.google.com/file/d/1UDhfK-ppmhd7TPCaCn8F1OPHINiOTkDy/view?usp=sharing)
+
 # Video Outline:
 
 * Raspberry Pi board boot-up via image generated using buildroot.
