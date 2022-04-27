@@ -70,7 +70,8 @@ Ananth Deshpande:
 * board bring up using buildroot.
 * Wifi configuration on buildroot.
 * I2C configuration for sensors in buildroot.
-* client code development.
+* Server code development.
+* Client code modification to read both sensors.
 * Server-client code integration and testing.
 
 Abhishek Suryawanshi:
@@ -85,7 +86,7 @@ Karthik Baggaon Rajendra:
 * I2C interfacing of temperature sensor MLX90614.
 * 16x2 LCD interfacing.
 * GPIO configuration for LCD in buildroot.
-* Server code development.
+* client code development.
 
 ## Team project members:
 
