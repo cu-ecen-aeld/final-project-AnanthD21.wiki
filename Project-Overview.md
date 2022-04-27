@@ -15,7 +15,7 @@ Both server and client shall run on Raspberry Pi hardware.
 * Interface HTU21D humidity sensor with Raspberry Pi using I2C.
 * Interface 16x2 LCD to display sensor values.
 * Establish client-server communication in order to transfer temperature and humidity sensor data.
-* Enable NTP for timestamping sensor data.
+* Enable NTP on client for timestamping sensor data.
 
 # Motivation
 * To implement buildroot concepts learnt in AESD class on Raspberry Pi.
