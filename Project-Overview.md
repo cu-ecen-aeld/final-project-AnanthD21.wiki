@@ -1,5 +1,5 @@
 # Overview
-This project aims to obtain indoor ambience parameters utilizing temperature and humidity sensors.
+This project aims to obtain **indoor ambience parameters** utilizing temperature and humidity sensors.
 The application of this project would be to obtain current temperature and humidity levels which can
 be used in food storage units, homes, laboratories etc.
 We shall employ server-client communication as fundamental means of data transfer. In order to display
